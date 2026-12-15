@@ -1,0 +1,17 @@
+# Keep private and source files out of this showcase repo
+*.php
+*.zip
+plugin/
+src/
+wp-config*.php
+.env
+*.sql
+*.sqlite
+backups/
+*backup*
+*hours*
+*timesheet*
+*diary*
+*birthday*
+*friends*
+.DS_Store
